@@ -90,3 +90,7 @@ Other flags: `--port`, `--name "Movie night"`, `--channels 1` (mono, half the ba
 - Applying the sync-test recommendation automatically
 - Acoustic calibration with the phone mic, to measure Bluetooth delay (needs HTTPS)
 - Background playback on iOS (would need a native or PWA wrapper)
+
+## License
+
+[MIT](LICENSE). The libraries in the web app keep their own licenses: MIT, plus Apache-2.0 for HeroUI.
