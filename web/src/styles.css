@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* Brand accent: party violet. */
+:root,
+.light,
+[data-theme="light"] {
+  --accent: oklch(0.56 0.22 290);
+}
+.dark,
+[data-theme="dark"] {
+  --accent: oklch(0.68 0.19 292);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Soft glow behind the page header. */
+.hero-glow {
+  background:
+    radial-gradient(60% 50% at 50% 0%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 70%);
+}
+
+/* Live level bars on the listener card. */
+.eq-bar {
+  transform-origin: bottom;
+  transition: transform 90ms linear;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--success) 55%, transparent); }
+  100% { box-shadow: 0 0 0 10px transparent; }
+}
+.live-dot {
+  animation: pulse-ring 1.6s ease-out infinite;
+}
+
+@keyframes tick-flash {
+  0% { transform: scale(0.6); opacity: 0.9; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+.tick-ring {
+  opacity: 0;
+}
+.tick-flash {
+  animation: tick-flash 420ms ease-out;
+}

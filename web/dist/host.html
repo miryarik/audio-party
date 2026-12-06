@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Audio Party · Host</title>
+  <script>
+    // Follow the system theme before first paint (no flash).
+    (function () {
+      var m = window.matchMedia("(prefers-color-scheme: dark)");
+      function apply() {
+        var t = m.matches ? "dark" : "light";
+        document.documentElement.className = t;
+        document.documentElement.dataset.theme = t;
+      }
+      apply();
+      m.addEventListener("change", apply);
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/host-BTD43pNC.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-Dl_DZoUm.js">
+  <link rel="modulepreload" crossorigin href="/assets/api-2ywFV7MQ.js">
+  <link rel="stylesheet" crossorigin href="/assets/api-biw23VMy.css">
+</head>
+<body class="bg-background text-foreground antialiased">
+  <div id="root"></div>
+</body>
+</html>
